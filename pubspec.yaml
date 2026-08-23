@@ -1,0 +1,26 @@
+name: inspection_pro
+description: "A new Flutter device inspection project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  battery_plus: ^5.0.2
+  vibration: ^2.0.0
+  camera: ^0.10.5+9
+  pdf: ^3.10.7
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
